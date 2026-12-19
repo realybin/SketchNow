@@ -10,7 +10,7 @@ workflows:
         - 'danielpalme/reportgenerator-github-action@5.5.12'
         - 'fastify/github-action-merge-dependabot@v3.15.0'
     '.github/workflows/code_coverage_comment.yml':
-        - 'marocchino/sticky-pull-request-comment@v3.0.5'
+        - 'marocchino/sticky-pull-request-comment@v4.0.2'
     '.github/workflows/releases.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-dotnet@v6.1.0'
@@ -55,8 +55,8 @@ dependencies:
         uses:
             - 'actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3'
             - 'dependabot/fetch-metadata@25dd0e34f4fe68f24cc83900b1fe3fe149efef98'
-    'marocchino/sticky-pull-request-comment@v3.0.5':
-        ref: 'v3.0.5'
-        commit: 'sha1-5770ad5eb8f42dd2c4f34da00c94c5381e49af88'
+    'marocchino/sticky-pull-request-comment@v4.0.2':
+        ref: 'v4.0.2'
+        commit: 'sha1-c3e6139e1aa911ef0265c0fbefdcf036f68acdfe'
         owner_id: 128431
         repo_id: 223043916
